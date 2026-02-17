@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Product</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="font-montserrat">
+  <!--navbar-->
+  <header class="sticky top-0 z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <!--kiri-->
+      <div class="flex items-center gap-6">
+        <button id="menuBtn" class="lg:hidden text-2xl">
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <nav class="hidden lg:flex gap-6 text-sm tracking-wider">
+          <a href="#" class="hover:opacity-60">Machines</a>
+          <a href="#" class="hover:opacity-60">Accessories</a>
+          <a href="#" class="hover:opacity-60">Coffee</a>
+          <a href="#" class="hover:opacity-60">Bundles</a>
+        </nav>
+      </div>
+
+      <a href="./index.html" class="text-2xl font-semibold uppercase tracking-widest">
+        Ratio
+      </a>
+
+      <!--kanan-->
+      <div class="flex items-center gap-6 text-sm tracking-wider">
+        <a href="#" class="hidden lg:block hover:opacity-60">Search</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Journal</a>
+        <a href="./login.html" class="hidden lg:block hover:opacity-60">Log in</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Support</a>
+        <a href="#" class="text-xl"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+    </div>
+
+    <!--mobile menu-->
+    <div id="mobileMenu" class="hidden lg:hidden fixed inset-0 bg-white px-6 py-10">
+
+      <div class="flex justify-between mb-10">
+        <span class="text-xl font-semibold uppercase">Ratio</span>
+        <button id="closeBtn" class="text-2xl">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-6 text-xl">
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+        <a href="#">Coffee</a>
+        <a href="#">Bundles</a>
+        <a href="#">Search</a>
+        <a href="#">Journal</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--product-->
+  <section class="bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-16 lg:flex lg:gap-24">
+
+      <!--image-->
+      <div class="lg:w-1/2 flex justify-center">
+        <div class="bg-white rounded-xl p-6 w-full max-w-lg">
+          <img src="./assets/p-1.png" alt="detail" class="w-full h-105 object-contain mx-auto">
+        </div>
+      </div>
+
+      <!--text-->
+      <div class="lg:w-1/2">
+        <h1 class="text-2xl font-medium leading-snug xl:text-xl">
+          Able Basket Coffee Filter for <br>Ratio Six and Eight S2
+        </h1>
+
+        <span class="text-xl font-medium block mt-4 xl:text-xl">$34.50</span>
+
+        <div class="mt-8 border rounded-md flex items-center gap-4 w-fit px-4 py-2">
+          <button><i class="ri-subtract-fill"></i></button>
+          <span>1</span>
+          <button><i class="ri-add-line"></i></button>
+        </div>
+
+        <!--button-->
+        <div class="bg-green-950 mt-6 py-3 rounded-md text-center w-80 xl:w-96">
+          <a href="./cart-checkout.html"><button class="uppercase text-white tracking-wider text-sm xl:text-base">
+            add to cart
+          </button></a>
+        </div>
+
+        <!--desc-->
+        <div class="mt-8 max-w-xl">
+          <p class="text-sm font-medium tracking-wider text-gray-700 xl:text-base">
+            In stock. Ships same day if ordered by 12pm PST.
+          </p>
+
+          <p class="mt-6 text-sm/6 leading-6 tracking-wide text-gray-700 xl:text-sm/6">
+            From our longtime collaboration partners at <span class="underline decoration-[#bababa] decoration-2 underline-offset-2">Able</span> comes Basket, a reusable, stainless steel filter meticulously engineered for optimal water flow, coffee extraction, and flavor. Basket lets you ditch paper filters for good, cleans up easy, is built to last, and (best of all) works perfectly with your <span class="underline decoration-[#bababa] decoration-2 underline-offset-4">Ratio Six</span> and <span class="underline decoration-[#bababa] decoration-2 underline-offset-4">Ratio Eight Series 2</span>. You'll experience a rich cup of coffee with a bit more aromatic oils than from paper filters, but without the muddiness you often get with metal filters.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--reviews-->
+  <section>
+    <div class="bg-[#f2f3f4] px-6 py-10">
+      <div class="text-left">
+        <h1 class="text-2xl font-medium tracking-wider xl:text-2xl">4.68</h1>
+        <p class="text-sm tracking-wide xl:text-base">Based on 63 reviews</p>
+      </div>
+      <div class="border-2 rounded px-6 py-2 mt-8 text-center">
+        <button class="uppercase text-sm font-medium xl:text-xl">write review</button>
+      </div>
+      <div class="mt-10 flex justify-between border-b border-b-[#bababa] py-8">
+        <span class="text-base font-medium xl:text-lg">Sort</span>
+        <span class="text-base font-medium border-b-2 xl:text-lg">Product Reviews</span>
+      </div>
+      <!--review 1-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-base tracking-wide font-medium mb-4 xl:text-base">Anne Barnett</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">Excellent product! Easy to use... <br><span
+              class="font-medium">Able Basket Coffee Filter for Ratio Six</span><br>Excellent product! Easy to use &
+            easy to clean! No plastic!</p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+      <!--review-2-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-base tracking-wide font-medium mb-4 xl:text-base">Chantel Walker</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">... <br><span class="font-medium">Able Basket Coffee Filter for
+              Ratio Six</span><br>Reviewer didn't leave any comments</p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+      <!--review-3-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-base tracking-wide font-medium mb-4 xl:text-base">Gene Bergoffen</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">Completely compatible with Ratio Eight... <br><span
+              class="font-medium">Able Basket Coffee Filter for Ratio Six</span><br>Completely compatible with Ratio
+            Eight S2, and easy to use and clean. <br>Coffee tastes just right. </p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+      <!--review-4-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-lg tracking-wide font-medium mb-4 xl:text-base">Marcia Miller</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">Love the basket. No... <br><span class="font-medium">Able Basket
+              Coffee Filter for Ratio Six</span><br>Love the basket. No grounds left in pot. No paper taste from using
+            paper filters.</p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+      <!--review-5-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-base tracking-wide font-medium mb-4 xl:text-base">Eric Sturm</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">Fits the ratio coffee maker... <br><span
+              class="font-medium">Able Basket Coffee Filter for Ratio Six </span><br>Fits the ratio coffee maker nicely
+          </p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+      <!--review-6-->
+      <div>
+        <div class="mt-15 text-left">
+          <h1 class="text-base tracking-wide font-medium mb-4 xl:text-base">Susan L Stone</h1>
+          <p class="text-sm/6 tracking-wide xl:text-sm">Like the richness of the... <br><span class="font-medium">Able
+              Basket Coffee Filter for Ratio Six </span><br>Like the richness of the coffee using the basket. The paper
+            filter must remove some of the taste. </p>
+        </div>
+        <div class="mt-2 flex items-center gap-2 border-b border-b-[#bababa] py-10">
+          <span class="text-xs font-medium xl:text-xs">Was this review helpful?</span>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Yes</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Report</button>
+          <button class="text-[10px] font-medium border-b xl:text-[10px]">Share</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--footer-->
+  <footer class="bg-black text-white py-15">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-10 lg:gap-20 2xl:gap-32">
+      <!--column 1-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Shop</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Machines</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Coffee</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <!--column 2-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Support</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+        </ul>
+      </div>
+      <!--column 3-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">About</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <!--column 4-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Follow Us</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-sm mt-10 2xl:text-lg 2xl:mt-12">
+      &copy; 2024 Ratio Coffee. All rights reserved.
+    </div>
+  </footer>
+
+
+
+
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

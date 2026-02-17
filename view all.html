@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View All</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="font-montserrat">
+  <!--navbar-->
+  <header class="sticky top-0 z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <!--kiri-->
+      <div class="flex items-center gap-6">
+        <button id="menuBtn" class="lg:hidden text-2xl">
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <nav class="hidden lg:flex gap-6 text-sm tracking-wider">
+          <a href="#" class="hover:opacity-60">Machines</a>
+          <a href="#" class="hover:opacity-60">Accessories</a>
+          <a href="#" class="hover:opacity-60">Coffee</a>
+          <a href="#" class="hover:opacity-60">Bundles</a>
+        </nav>
+      </div>
+
+      <a href="./index.html" class="text-2xl font-semibold uppercase tracking-widest">
+        Ratio
+      </a>
+
+      <!--kanan-->
+      <div class="flex items-center gap-6 text-sm tracking-wider">
+        <a href="#" class="hidden lg:block hover:opacity-60">Search</a>
+        <a href="./login.html" class="hidden lg:block hover:opacity-60">Log in</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Journal</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Support</a>
+        <a href="#" class="text-xl"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+    </div>
+
+    <!--mobile menu-->
+    <div id="mobileMenu" class="hidden lg:hidden fixed inset-0 bg-white px-6 py-10">
+
+      <div class="flex justify-between mb-10">
+        <span class="text-xl font-semibold uppercase">Ratio</span>
+        <button id="closeBtn" class="text-2xl">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-6 text-xl">
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+        <a href="#">Coffee</a>
+        <a href="#">Bundles</a>
+        <a href="#">Search</a>
+        <a href="#">Journal</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--awal-->
+  <section class="bg-gray-200">
+    <div>
+      <img src="./assets/machines.png" alt="machines" class="w-full object-cover lg:h-90">
+    </div>
+    <div class="flex justify-between px-2 py-5 xl:px-8 text-center xl:flex xl:justify-center xl:gap-15">
+      <a href="#" class="border-b text-sm font-medium xl:text-base">View All</a>
+      <a href="#" class="text-sm font-medium hover:border-b xl:base">Machines</a>
+      <a href="#" class="text-sm font-medium hover:border-b xl:base">Accesories</a>
+      <a href="#" class="text-sm font-medium hover:border-b xl:base">Bundles</a>
+      <a href="#" class="text-sm font-medium hover:border-b xl:base">Coffee</a>
+    </div>
+  </section>
+
+  <!--view all-->
+  <section class="bg-white">
+    <div class="text-center px-6 py-15">
+      <h1 class="text-2xl font-medium tracking-wide xl:text-2xl 2xl:text-2xl">Products</h1>
+      <p class="text-sm mt-4 font-medium uppercase xl:text-base 2xl:text-lg">compatible with</p>
+    </div>
+    <!--view all slider-->
+    <div class="relative px-6">
+      <div
+        class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory [&::-webkit-scrollbar]:hidden xl:gap-30 2xl:gap-36">
+        <!--item-->
+        <div class="min-w-65 snap-center bg-gray-100 rounded-xl p-6 flex flex-col items-center justify-center">
+          <img src="./assets/vw-1.png" class="h-20 object-contain mb-4">
+          <p class="text-sm font-medium xl:text-base">Ratio Eight S2</p>
+        </div>
+
+        <div class="min-w-65 snap-center bg-gray-100 rounded-xl p-6 flex flex-col items-center justify-center">
+          <img src="./assets/vw-2.png" class="h-20 object-contain mb-4">
+          <p class="text-sm font-medium xl:text-base">Ratio Eight OG</p>
+        </div>
+
+        <div class="min-w-65 snap-center bg-gray-100 rounded-xl p-6 flex flex-col items-center justify-center">
+          <img src="./assets/vw-3.png" class="h-20 object-contain mb-4">
+          <p class="text-sm font-medium xl:text-lg">Ratio Six</p>
+        </div>
+
+        <div class="min-w-65 snap-center bg-gray-100 rounded-xl p-6 flex flex-col items-center justify-center">
+          <img src="./assets/vw-4.png" class="h-20 object-contain mb-4">
+          <p class="text-sm font-medium xl:text-base">Ratio Four</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--products-->
+  <section class="bg-white min-h-screen px-4 py-6 lg:min-h-16">
+    <!-- product grid -->
+    <div class="grid grid-cols-2 gap-y-4 mt-10 mb-10 lg:grid-cols-4">
+      <!-- product 1 -->
+      <div class="group">
+        <div class="relative overflow-hidden">
+          <a href="./detail.html"><img src="./assets/p-1.png" alt="product 1" class="img-product"></a>
+        </div>
+        <div class="text-center mt-4">
+          <p class="text-base font-medium mb-2 px-2 tracking-wide xl:text-base 2xl:text-xl">Able Basket Coffee Filter for Ratio Six
+            and Eight S2</p>
+          <p class="text-sm font-semibold mb-3 xl:text-base 2xl:text-lg">$34.50</p>
+        </div>
+      </div>
+      <!-- product 2 -->
+      <div class="group">
+        <div class="relative overflow-hidden">
+          <img src="./assets/p-2.png" alt="product 2" class="img-product">
+        </div>
+        <div class="text-center mt-4">
+          <p class="text-base font-medium mb-2 px-2 tracking-wide xl:text-base 2xl:text-xl">Acaia Lunar Scale</p>
+          <p class="text-sm font-semibold mb-3 xl:text-base 2xl:text-lg">$250.00</p>
+        </div>
+      </div>
+      <!-- product 3 -->
+      <div class="group">
+        <div class="relative overflow-hidden">
+          <img src="./assets/p-3.png" alt="product 3" class="img-product">
+        </div>
+        <div class="text-center mt-4">
+          <p class="text-base font-medium mb-2 px-2 tracking-wide xl:text-base 2xl:text-xl">Acaia Pearl Scale - Pitch Black</p>
+          <p class="text-sm font-semibold mb-3 xl:text-base 2xl:text-lg">$150.00</p>
+        </div>
+      </div>
+      <!-- product 4 -->
+      <div class="group">
+        <div class="relative overflow-hidden">
+          <img src="./assets/p-4.png" alt="product 4" class="img-product">
+        </div>
+        <div class="text-center mt-4">
+          <p class="text-base font-medium mb-2 px-2 tracking-wide xl:text-base 2xl:text-xl">Airspace Glass Cofee Canister</p>
+          <p class="text-sm font-semibold mb-3 xl:text-base 2xl:text-lg">$36.00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--footer-->
+  <footer class="bg-black text-white py-15">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-10 lg:gap-20 2xl:gap-32">
+      <!--column 1-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Shop</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Machines</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Coffee</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <!--column 2-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Support</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+        </ul>
+      </div>
+      <!--column 3-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">About</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <!--column 4-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Follow Us</h2>
+        <ul class="space-y-2 text-sm 2xl:text-lg">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-sm mt-10 2xl:text-lg 2xl:mt-12">
+      &copy; 2024 Ratio Coffee. All rights reserved.
+    </div>
+  </footer>
+
+
+
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

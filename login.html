@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="font-montserrat">
+  <!--navbar-->
+  <header class="sticky top-0 z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <!--kiri-->
+      <div class="flex items-center gap-6">
+        <button id="menuBtn" class="lg:hidden text-2xl">
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <nav class="hidden lg:flex gap-6 text-sm  tracking-wider">
+          <a href="#" class="hover:opacity-60">Machines</a>
+          <a href="#" class="hover:opacity-60">Accessories</a>
+          <a href="#" class="hover:opacity-60">Coffee</a>
+          <a href="#" class="hover:opacity-60">Bundles</a>
+        </nav>
+      </div>
+
+      <a href="./index.html" class="text-2xl font-semibold uppercase tracking-widest">
+        Ratio
+      </a>
+
+      <!--kanan-->
+      <div class="flex items-center gap-6 text-sm tracking-wider">
+        <a href="#" class="hidden lg:block hover:opacity-60">Search</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Log in</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Journal</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Support</a>
+        <a href="#" class="text-xl"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+    </div>
+
+    <!--mobile menu-->
+    <div id="mobileMenu" class="hidden lg:hidden fixed inset-0 bg-white px-6 py-10">
+
+      <div class="flex justify-between mb-10">
+        <span class="text-xl font-semibold uppercase">Ratio</span>
+        <button id="closeBtn" class="text-2xl">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-6 text-xl">
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+        <a href="#">Coffee</a>
+        <a href="#">Bundles</a>
+        <a href="#">Search</a>
+        <a href="#">Journal</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--login-->
+  <section class="flex flex-1 items-center justify-center px-6">
+    <div class="w-full max-w-md">
+
+      <!--title-->
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-medium">Welcome Back</h2>
+        <p class="text-sm text-gray-500 mt-3">
+          Log in to your account to continue.
+        </p>
+      </div>
+
+      <!--form-->
+      <form class="space-y-6">
+
+        <!--email-->
+        <div>
+          <label class="text-sm tracking-wide">Email</label>
+          <input type="email" placeholder="Enter your email"
+            class="w-full mt-2 px-4 py-3 border border-gray-300 focus:outline-none focus:border-black transition" />
+        </div>
+
+        <!--password-->
+        <div>
+          <label class="text-sm tracking-wide">Password</label>
+          <input type="password" placeholder="Enter your password"
+            class="w-full mt-2 px-4 py-3 border border-gray-300 focus:outline-none focus:border-black transition" />
+        </div>
+
+        <!--remember & forgot-->
+        <div class="flex justify-between text-sm">
+          <label class="flex items-center gap-2">
+            <input type="checkbox" class="accent-black" />
+            Remember me
+          </label>
+          <a href="#" class="hover:underline">Forgot password?</a>
+        </div>
+
+        <!--button-->
+        <button type="submit" class="w-full mt-4 uppercase tracking-widest text-sm py-3 border border-black
+                 hover:bg-[#e0c4a0] hover:text-black hover:border-black transition">
+          Log In
+        </button>
+      </form>
+
+      <!--register-->
+      <div class="text-center mt-10 text-sm">
+        Don’t have an account?
+        <a href="#" class="underline hover:opacity-60">Create one</a>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+
+</html>

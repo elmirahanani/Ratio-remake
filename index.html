@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="font-montserrat">
+  <!--navbar-->
+  <header class="sticky top-0 z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <!--kiri-->
+      <div class="flex items-center gap-6">
+        <button id="menuBtn" class="lg:hidden text-2xl">
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <nav class="hidden lg:flex gap-6 text-sm tracking-wider">
+          <a href="#" class="hover:opacity-60">Machines</a>
+          <a href="#" class="hover:opacity-60">Accessories</a>
+          <a href="#" class="hover:opacity-60">Coffee</a>
+          <a href="#" class="hover:opacity-60">Bundles</a>
+        </nav>
+      </div>
+
+      <a href="./index.html" class="text-2xl font-semibold uppercase tracking-widest">
+        Ratio
+      </a>
+
+      <!--kanan-->
+      <div class="flex items-center gap-6 text-sm tracking-wider">
+        <a href="#" class="hidden lg:block hover:opacity-60">Search</a>
+        <a href="./login.html" class="hidden lg:block hover:opacity-60">Log in</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Journal</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Support</a>
+        <a href="./cart-checkout.html" class="text-xl"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+    </div>
+
+    <!--mobile menu-->
+    <div id="mobileMenu" class="hidden lg:hidden fixed inset-0 bg-white px-6 py-10">
+
+      <div class="flex justify-between mb-10">
+        <span class="text-xl font-semibold uppercase">Ratio</span>
+        <button id="closeBtn" class="text-2xl">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-6 text-xl">
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+        <a href="#">Coffee</a>
+        <a href="#">Bundles</a>
+        <a href="#">Search</a>
+        <a href="#">Journal</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--hero-->
+  <section>
+    <div class="relative hero-section flex w-full h-[70vh] overflow-hidden">
+      <img src="./assets/hero.png" alt="hero-image" class="w-full h-full object-cover object-center">
+    </div>
+    <div class="absolute inset-0  flex flex-col items-center justify-center text-white z-50 lg:z-40 px-4 text-center">
+      <h1 class="text-3xl text-shadow-lg/20 font-semibold md:text-4xl">Last call for the Eight Original.</h1>
+      <p class="mt-6 text-lg text-shadow-lg/20 lg:text-xl">When they're gone, they're gone. Now 35% off.</p>
+      <button
+        class="uppercase text-md text-shadow-lg/20 mt-6 px-10 py-2 border hover:bg-[#e0c4a0] hover:text-black hover:border-black transition">Shop
+        The Eight Original</button>
+    </div>
+  </section>
+
+  <!--meet ratio line up-->
+  <section>
+    <div class="max-w-5xl mx-auto my-20 px-4 text-center space-y-8">
+      <h1 class="text-3xl font-medium">Meet the Ratio line-up.</h1>
+      <p class="text-base font-normal">Every Ratio machine is inspired by the beautiful ritual of manual brewing, often
+        called pour over. Many of us love the taste of pour over but not the attention to detail and precision required
+        for a consistent result. Enter Ratio.</p>
+    </div>
+  </section>
+
+  <!--product-->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 relative">
+      <!--carousel-->
+      <div id="carousel"
+        class="flex gap-16 overflow-x-auto scroll-smooth snap-x snap-mandatory [&::-webkit-scrollbar]:hidden">
+
+        <!--item 1-->
+        <div class="min-w-[320px] snap-center text-center">
+          <img src="./assets/product-1.png" alt="product-1" class="mx-auto w-[320px]" />
+          <div class="mt-4">★★★★★</div>
+          <div class="flex justify-between mt-2">
+            <h1 class="font-medium">Ratio Four Coffee Machine</h1>
+            <p>$279</p>
+          </div>
+        </div>
+
+        <!--item 2-->
+        <div class="min-w-[320px] snap-center text-center">
+          <img src="./assets/product-2.png" alt="product-2" class="mx-auto w-[320px]" />
+          <div class="mt-4">★★★★★</div>
+          <div class="flex justify-between mt-2">
+            <h1 class="font-medium">Ratio Six Coffee Machine</h1>
+            <p>$359</p>
+          </div>
+        </div>
+
+        <!--item 3-->
+        <div class="min-w-[320px] snap-center text-center">
+          <img src="./assets/product-3.png" alt="product-3" class="mx-auto w-[320px]" />
+          <div class="mt-4">★★★★★</div>
+          <div class="flex justify-between mt-2">
+            <h1 class="font-medium">Ratio Eight Series 2 Coffee Machine</h1>
+            <p>$799</p>
+          </div>
+        </div>
+
+        <!--item 4-->
+        <div class="min-w-[320px] snap-center text-center">
+          <img src="./assets/product-4.png" alt="product-4" class="mx-auto w-[320px]" />
+          <div class="mt-4">★★★★★</div>
+          <div class="flex justify-between mt-2">
+            <h1 class="font-medium">Ratio Eight Original Coffee Machine</h1>
+            <p>$584.35</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--compare-->
+  <section>
+    <div class="bg-[#d7d9cf] mt-0 px-6 py-15">
+      <div>
+        <span class="uppercase text-sm font-medium md:text-base">the right ratio for you</span>
+        <h1 class="text-2xl font-medium py-3 md:text-3xl">Compare Ratio machines.</h1>
+        <p class="text-sm/6 font-base tracking-wide py-1 md:text-base">Whatever Ratio model you choose is the product of
+          our closest
+          attention to
+          detail and commitment to incredible coffee. We've made it easy for you to compare each model side by side.</p>
+      </div>
+      <div>
+        <button
+          class="uppercase text-sm px-6 py-2 border rounded hover:bg-[#e0c4a0] hover:text-black hover:border-black transition mt-10 md:text-base md:px-8 md:py-2 md:hover:bg-[#e0c4a0]">compare</button>
+      </div>
+    </div>
+    <div class="relative hero-section flex w-full h-[45vh] overflow-hidden">
+      <img src="./assets/compare-mobile.png" alt="image-mobile" class="w-full h-full object-cover object-center">
+    </div>
+  </section>
+
+  <!--featured machine-->
+  <section class="bg-[#ebe6dc] py-15">
+    <div>
+      <!--image-->
+      <div class="lg:ml-50">
+        <img src="./assets/featured.png" alt="featured-image">
+      </div>
+      <!--teks-->
+      <div class="py-6 px-4">
+        <span class="text-sm font-semibold uppercase lg:text-base">featured machine</span>
+        <h1 class="text-3xl font-medium mt-8 lg:text-4xl">Ratio Eight S2</h1>
+        <p class="text-sm/6 font-medium tracking-wider mt-4">The Eight Series 2 brings thoughtful upgrades to our
+          original design. A new stainless steel and glass hot water path, dual recipe brew programs, and a durable
+          matte surface offer improved performance without changing the silhouette. With solid wood, handblown glass,
+          and one-button simplicity, it’s still everything you loved—just refined where it matters most.</p>
+      </div>
+      <!--kolom-->
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2 px-2 pb-10">
+        <!--icon 1-->
+        <div class="flex items-start justify-start space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-1.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Automated Bloom Cycle</p>
+        </div>
+        <!--icon 2-->
+        <div class="flex items-start justify-start space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-4.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Stainless Steel Showerhead</p>
+        </div>
+        <!--icon 3-->
+        <div class="flex items-start justify-start space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-2.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Real Hardwood Trim</p>
+        </div>
+        <!--icon 4-->
+        <div class="flex items-start justify-start space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-5.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Precision Water <br> Temperature Control</p>
+        </div>
+        <!--icon 5-->
+        <div class="flex items-start justify-start space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-3.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Borosilicate Glass Water <br>Lines</p>
+        </div>
+        <!--icon 6-->
+        <div class="flex items-center justify-center space-y-1 py-2 px-2 gap-x-1.5">
+          <img src="./assets/icon-6.png" alt="">
+          <p class="text-sm font-medium pb-1 lg:text-base">Full and Half Batch Recipe Modes</p>
+        </div>
+      </div>
+      <!--button-->
+      <div class="relative flex items-center justify-center">
+        <a href="./view all.html"><button
+            class="uppercase text-xs font-medium tracking-widest mt-6 px-12 py-3 border rounded hover:bg-[#e0c4a0] hover:text-black hover:border-black transition">shop
+            ratio eight s2</button></a>
+      </div>
+    </div>
+  </section>
+
+  <!--bundles-->
+  <section>
+    <!--teks-->
+    <div class="px-4 py-6 mt-6 text-center">
+      <h1 class="text-2xl font-medium">Find Your Best Bundle.</h1>
+      <p class="text-sm/6 tracking-wide mt-6 leading-7">Finding the right setup shouldn’t feel complicated. <br>Our
+        curated bundles pair brewers, grinders, and <br>essentials that complement each other beautifully, <br>giving
+        you a streamlined path to better coffee at home. <br>Choose the combination that fits your routine and <br>enjoy
+        a more effortless, consistent brew every day.</p>
+    </div>
+    <!--button-->
+    <div class="relative flex items-center justify-center">
+      <button
+        class="uppercase text-xs font-medium mt-6 px-12 py-3 border rounded hover:bg-[#e0c4a0] hover:text-black hover:border-black transition">shop
+        bundles</button>
+    </div>
+    <!--image-->
+    <div>
+      <img src="./assets/bundles-1.png" alt="bundles-image" class="mt-10 w-full">
+    </div>
+  </section>
+
+  <!--benefits-->
+  <section>
+    <div class="px-6 py-16">
+      <div class="text-center">
+        <h1 class="text-2xl font-medium">The many Benefits</h1>
+        <p class="text-sm/6 font-medium tracking-wide mt-6 leading-7">Brewing should feel effortless, intuitive, and
+          quietly
+          elevating. With thoughtfully engineered details and materials that last, Ratio helps you enjoy better coffee
+          with fewer variables to manage and more moments to savor. Each feature is designed to bring clarity,
+          consistency, and a little everyday delight to your routine.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--what customers say-->
+  <section class="bg-[#f4f3ef] py-24">
+
+    <div class="max-w-6xl mx-auto px-6">
+      <h1 class="text-3xl font-semibold mb-16">What our lovely <br> customers say.</h1>
+
+      <!--track-->
+      <div id="testimonialTrack"
+        class="flex gap-20 overflow-x-auto scroll-smooth snap-x snap-mandatory [&::-webkit-scrollbar]:hidden">
+
+        <!--items-->
+        <div class="min-w-full snap-center">
+          <p class="text-lg italic leading-relaxed mb-6">
+            I know that creating a machine like this must have taken an incredible
+            amount of work, not just in designing it, but likely through countless
+            iterations and refinements.
+          </p>
+          <span class="font-medium">Robert Sleight</span>
+        </div>
+
+        <div class="min-w-full snap-center">
+          <p class="text-lg italic leading-relaxed mb-6">
+            This is the best coffee machine I’ve ever owned. Every cup feels
+            intentional and beautifully consistent.
+          </p>
+          <span class="font-medium">Jennifer Lane</span>
+        </div>
+
+        <div class="min-w-full snap-center">
+          <p class="text-lg italic leading-relaxed mb-6">
+            Ratio removes all the stress from brewing and lets me enjoy coffee the
+            way it should be enjoyed.
+          </p>
+          <span class="font-medium">Michael Brown</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--footer-->
+  <footer class="bg-black text-white py-15">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-10">
+      <!--column 1-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Shop</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Machines</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Coffee</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <!--column 2-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Support</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+        </ul>
+      </div>
+      <!--column 3-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">About</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <!--column 4-->
+      <div class="space-y-4">
+        <h2 class="font-semibold text-lg">Follow Us</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-sm mt-10">
+      &copy; 2024 Ratio Coffee. All rights reserved.
+    </div>
+  </footer>
+
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

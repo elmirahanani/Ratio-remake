@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart & check out</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="font-montserrat">
+  <!--navbar-->
+  <header class="sticky top-0 z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <!--kiri-->
+      <div class="flex items-center gap-6">
+        <button id="menuBtn" class="lg:hidden text-2xl">
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <nav class="hidden lg:flex gap-6 text-sm tracking-wider">
+          <a href="#" class="hover:opacity-60">Machines</a>
+          <a href="#" class="hover:opacity-60">Accessories</a>
+          <a href="#" class="hover:opacity-60">Coffee</a>
+          <a href="#" class="hover:opacity-60">Bundles</a>
+        </nav>
+      </div>
+
+      <a href="./index.html" class="text-2xl font-semibold uppercase tracking-widest">
+        Ratio
+      </a>
+
+      <!--kanan-->
+      <div class="flex items-center gap-6 text-sm tracking-wider">
+        <a href="#" class="hidden lg:block hover:opacity-60">Search</a>
+        <a href="./login.html" class="hidden lg:block hover:opacity-60">Log in</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Journal</a>
+        <a href="#" class="hidden lg:block hover:opacity-60">Support</a>
+        <a href="#" class="text-xl"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+    </div>
+
+    <!--mobile menu-->
+    <div id="mobileMenu" class="hidden lg:hidden fixed inset-0 bg-white px-6 py-10">
+
+      <div class="flex justify-between mb-10">
+        <span class="text-xl font-semibold uppercase">Ratio</span>
+        <button id="closeBtn" class="text-2xl">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-6 text-xl">
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+        <a href="#">Coffee</a>
+        <a href="#">Bundles</a>
+        <a href="#">Search</a>
+        <a href="#">Journal</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--cart-->
+  <section class="bg-white ml-20">
+    <div class="mt-8 mr-4 text-left">
+      <h1 class="text-xl font-medium border-b border-b-[#e4e4e4] py-6">
+        Cart
+      </h1>
+      <div class="flex items-start gap-6 mt-6 border-b border-b-[#e4e4e4] pb-6">
+        <!--image-->
+        <img src="./assets/p-1.png" alt="cart-item" class="w-28">
+        <!--teks-->
+        <div class="flex flex-col gap-3 max-w-md">
+          <h1 class="text-sm font-semibold tracking-wide">
+            Able Basket Coffee Filter for Ratio Six and Eight S2
+          </h1>
+          <span class="text-sm font-medium tracking-wide">$34.50</span>
+          <!--qty-->
+          <div class="border rounded flex items-center gap-4 w-fit px-4 py-1">
+            <button><i class="ri-subtract-fill"></i></button>
+            <span>1</span>
+            <button><i class="ri-add-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <button
+          class="text-xs font-medium text-[#bababa] underline decoration-[#bababa] decoration-2 underline-offset-4">Add
+          an optional note</button>
+      </div>
+    </div>
+  </section>
+
+  <!--total-->
+  <section class="bg-[#f1ece6] ml-20">
+    <div class="mt-20 mr-4 text-left">
+      <div class="px-6 py-8 border-b border-b-[#bababa] ml-2">
+        <p class="text-xs tracking-wide">Spend $26.00 more and receive <span class="font-medium">free shipping</span>
+        </p>
+      </div>
+      <div class="flex justify-between px-6 py-4 mt-4 border-b border-b-[#bababa] ml-2 ">
+        <h1 class="text-sm font-medium">Shipping</h1>
+        <p class="uppercase text-xs font-medium text-[#bababa]">Calculated at checkout</p>
+      </div>
+      <div class="flex justify-between px-6 py-4 mt-4 border-b border-b-[#bababa] ml-2">
+        <h1 class="text-sm font-semibold text-black">Subtotal</h1>
+        <p class="uppercase text-sm font-semibold text-black">$37.45</p>
+      </div>
+      <div class="px-6 py-6 mt-4 ml-2">
+        <h1 class="text-sm tracking-wide">Checkout+ by <span class="font-medium tracking-wide"><i
+              class="ri-paypal-line text-sm"></i>paypal</span></h1>
+        <p class="text-[10px] tracking-wide py-1">Get $1.73 CashBack, Delivery Protection, and Eco-Friendly Shipping</p>
+      </div>
+      <div class="px-4 py-3 mt-2 ml-6 text-center bg-[#09332c] text-white rounded">
+        <button>Checkout+ | $36.05</button>
+      </div>
+      <div class="px-4 py-3 mt-4 ml-6 text-center">
+        <button class="text-xs underline underline-offset-2">Continue Without Checkout+</button>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
